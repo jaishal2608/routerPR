@@ -9,4 +9,8 @@ router.get('/latest',(req,res)=>{
     res.send("Latest Post");
 });
 
+router.get('/new',(req,res)=>{
+    res.send("New Post");
+});
+
 module.exports = router;
